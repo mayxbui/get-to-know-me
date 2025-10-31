@@ -58,31 +58,6 @@ export default{
   min-width: 300px;
 }
 
-/* ul.dot {
-  list-style: none;
-  padding-left: 30px;
-  border-left: 2px solid #d4d9df;
-  position: relative;
-}
-
-ul.dot > li {
-  position: relative;
-  margin-bottom: 2rem;
-}
-
-ul.dot > li::before {
-  content: "";
-  position: absolute;
-  left: -11px;
-  top: 6px;
-  width: 14px;
-  height: 14px;
-  background-color: #a41f39;
-  border: 3px solid #fff;
-  border-radius: 50%;
-  box-shadow: 0 0 0 2px #a41f39;
-} */
-
  ul.helper {
   margin-top: 1rem;
   padding-left: 45px;

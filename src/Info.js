@@ -22,6 +22,7 @@ const Info = {
             date: "June 2025 - Aug 2025",
             position: "Lead Instructor",
             description: "Debugged and resolved over 80 student code errors across Java, Python, and Lua (Roblox Studio) projects while teaching week-long, personalized computer science curricula. Guided students in developing a password-checking system, a text-based adventure, and a Roblox game—achieving a 100% project showcase rate and 95% student and parent satisfaction in post-camp surveys. Additionally, coordinated outdoor and overnight activities for more than 90 campers, maintaining a 98% safety record and fostering an inclusive, organized, and engaging learning environment through close collaboration with camp leadership.",
+            skills: ["Lua","Java", "Python", "3D Printing"]
         },
         {
             name: "Women in Computer Science",
